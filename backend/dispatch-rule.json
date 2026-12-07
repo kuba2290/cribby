@@ -1,0 +1,8 @@
+{"name": "Cribby Dispatch Rule",
+"trunk_ids": ["ST_YOUR_TRUNK_ID"],
+"rule": {
+    "dispatchRuleIndividual": {
+      "roomPrefix": "cribby-"
+    }
+  }
+}

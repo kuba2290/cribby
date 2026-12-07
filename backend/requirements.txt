@@ -1,0 +1,16 @@
+livekit
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-deepgram 
+livekit-plugins-silero # for voice detection
+livekit-plugins-deepgram # for speech-to-text with keyterm prompting
+livekit-plugins-elevenlabs # for Nigerian voice TTS
+python-dotenv
+livekit-api
+flask[async]
+flask-cors
+flask
+uvicorn
+requests
+spitch
+supabase
