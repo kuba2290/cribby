@@ -41,7 +41,7 @@ Describe an area or landmark in Lagos, dates, guests, budget, and anything that 
 
 The older Python/LiveKit voice-agent implementation remains in `backend/` for reference.
 
-A sophisticated AI-powered voice assistant designed for real estate sales, featuring natural language processing, speech-to-text, and text-to-speech capabilities. The assistant, named Bella, acts as a Nigerian sales representative for Sujimoto luxury real estate.
+A sophisticated AI-powered voice assistant designed for real estate sales, featuring natural language processing, speech-to-text, and text-to-speech capabilities. The assistant, named Bella, acts as a Nigerian sales representative for a luxury real estate developer.
 
 ## Features
 
